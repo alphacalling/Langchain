@@ -1,0 +1,13 @@
+langchain
+python-dotenv
+ipykernel
+langchain-openai
+langchain_google_genai
+
+# genAiApp
+langchain_community
+bs4
+
+# ollama
+streamlit
+langchain-ollama
