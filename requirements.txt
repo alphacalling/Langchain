@@ -11,3 +11,14 @@ bs4
 # ollama
 streamlit
 langchain-ollama
+
+# data ingestion 
+pypdf #pdf
+openpyxl
+unstructured
+pandas #converting into excel etc 
+networkx
+msoffcrypto-tool #excel
+jq #json
+beautifulsoup4 #html
+requests

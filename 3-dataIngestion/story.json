@@ -1,0 +1,41 @@
+{
+  "title": "The Broken Pencil",
+  "characters": [
+    {
+      "name": "Boy",
+      "role": "A young boy who finds the broken pencil"
+    },
+    {
+      "name": "Old Teacher",
+      "role": "A wise teacher who teaches the boy an important lesson"
+    }
+  ],
+  "story": [
+    {
+      "section": "Discovery",
+      "text": "A boy once found an old, broken pencil on the road. Its body was scratched, and its tip was almost gone."
+    },
+    {
+      "section": "The Teacher",
+      "text": "He wanted to throw it away, but an old teacher nearby said, \"Give it to me.\""
+    },
+    {
+      "section": "The Lesson",
+      "text": "The teacher sharpened the pencil and used it to write a beautiful sentence."
+    },
+    {
+      "section": "The Quote",
+      "text": "Even when something is broken, it can still create something beautiful."
+    },
+    {
+      "section": "Realization",
+      "text": "The boy smiled and kept the pencil. Years later, whenever life became difficult, he remembered those words."
+    },
+    {
+      "section": "Life Lesson",
+      "text": "He learned that his weaknesses did not make him useless—they simply meant he had more to learn and more to give."
+    }
+  ],
+  "meaning": "We should never judge ourselves or others by our flaws. Even broken things—and broken people—can have great value.",
+  "moral": "Imperfection does not mean worthlessness."
+}
