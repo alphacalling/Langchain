@@ -22,3 +22,6 @@ msoffcrypto-tool #excel
 jq #json
 beautifulsoup4 #html
 requests
+
+# data transformer
+langchain-text-splitters

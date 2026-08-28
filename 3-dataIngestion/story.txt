@@ -1,129 +1,28 @@
-The Broken Pencil
+What is Lorem Ipsum?
+Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.
+It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.
+It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
 
-Characters:
+Where does it come from?
+Contrary to popular belief, Lorem Ipsum is not simply random text.
+It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
+Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.
+Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC.
+This book is a treatise on the theory of ethics, very popular during the Renaissance.
+The first line of Lorem Ipsum, "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.
+    The standard chunk of Lorem Ipsum used since 1966 is reproduced below for those interested.
+Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.
 
-Narrator
-Boy
-Old Teacher
-Scene 1: On the Road
+Why do we use it?
+It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.
+Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy.
+Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
 
-Narrator:
-One morning, a young boy was walking to school. On the way, he noticed an old, broken pencil lying on the road.
-
-Boy:
-Hmm… What is this? Just an old broken pencil. The tip is gone, and it's all scratched.
-
-Narrator:
-The boy picked it up and looked at it carefully.
-
-Boy:
-What's the point of keeping this? It's useless now. I'll just throw it away.
-
-Old Teacher:
-Wait, young man. Why are you throwing it away?
-
-Boy:
-Oh, sir! I found this pencil on the road. Look at it. It's broken and almost finished. I don't think anyone can use it anymore.
-
-Old Teacher:
-Are you sure about that?
-
-Boy:
-Yes, sir. What can anyone possibly do with such a broken pencil?
-
-Old Teacher:
-Give it to me. Let me show you something.
-
-Scene 2: The Lesson
-
-Narrator:
-The boy handed the pencil to the teacher. The teacher carefully sharpened it.
-
-Boy:
-Sir, why are you sharpening it? It's already so small.
-
-Old Teacher:
-Sometimes, we have to remove a little of the past to make room for a new beginning.
-
-Boy:
-What do you mean?
-
-Old Teacher:
-Watch.
-
-Narrator:
-The teacher took a piece of paper and wrote a beautiful sentence with the pencil.
-
-Old Teacher:
-“Even when something is broken, it can still create something beautiful.”
-
-Boy:
-Wow! It actually works!
-
-Old Teacher:
-Of course it does. A pencil doesn't become useless just because it is scratched or small.
-
-Boy:
-But it's not perfect anymore.
-
-Old Teacher:
-Neither are people.
-
-Boy:
-People?
-
-Old Teacher:
-Yes. We make mistakes. We fail. Sometimes people hurt us, and sometimes we lose confidence in ourselves. But none of that makes us useless.
-
-Boy:
-So you're saying that being broken doesn't mean being worthless?
-
-Old Teacher:
-Exactly. What matters is what you choose to do after you are hurt or disappointed.
-
-Scene 3: The Realization
-
-Boy:
-Sir, I think I understand. Sometimes I feel bad when I make mistakes at school. I think I'm not good enough.
-
-Old Teacher:
-Then remember this pencil. Its scratches don't stop it from writing.
-
-Boy:
-And my mistakes shouldn't stop me from trying.
-
-Old Teacher:
-That's right.
-
-Narrator:
-The boy looked at the pencil again. It was still old and scratched, but now he saw it differently.
-
-Boy:
-I'm not going to throw it away.
-
-Old Teacher:
-Why?
-
-Boy:
-Because it reminds me that I don't have to be perfect to have value.
-
-Old Teacher:
-And what will you do when you fail?
-
-Boy:
-I'll sharpen myself, learn from my mistakes, and try again.
-
-Narrator:
-The boy smiled and carefully placed the pencil in his bag. From that day onward, whenever he faced failure, he remembered the old pencil and the teacher's lesson.
-
-Boy:
-Maybe being broken isn't the end of the story. Maybe it's the beginning of becoming stronger.
-
-Narrator:
-And that day, the boy learned something more valuable than anything he could find in a classroom:
-
-“We may be imperfect, but we can still create something beautiful.”
-
-Meaningful Ending / Moral:
-
-Never judge your worth by your mistakes, failures, or imperfections. Sometimes, the things that seem broken only need a little patience, courage, and a second chance to show their true value.
+Where can I get some?
+There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.
+All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.
+It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable.
+The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.
