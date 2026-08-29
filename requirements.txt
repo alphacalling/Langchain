@@ -25,3 +25,8 @@ requests
 
 # data transformer
 langchain-text-splitters
+
+# embedding 
+langchain-openai
+sentence-transformers
+langchain-huggingface
