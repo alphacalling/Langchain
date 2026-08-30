@@ -30,3 +30,7 @@ langchain-text-splitters
 langchain-openai
 sentence-transformers
 langchain-huggingface
+
+# vectorstore
+chromadb
+faiss-cpu
