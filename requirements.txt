@@ -34,3 +34,6 @@ langchain-huggingface
 # vectorstore
 chromadb
 faiss-cpu
+
+# projects 
+langchain-classic
